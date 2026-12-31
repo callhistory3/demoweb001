@@ -9,6 +9,7 @@ data/*.sqlite
 data/*.sqlite-wal
 data/*.sqlite-shm
 uploads/
+demoweb001/
 
 # Environment & logs
 .env

@@ -8,6 +8,7 @@
     "dev:server": "node --watch server/index.js",
     "dev:client": "vite client --port 5173",
     "build": "vite build client",
+    "export:static": "node server/export-static.js",
     "start": "node server/index.js",
     "seed": "node server/seed.js --force"
   },

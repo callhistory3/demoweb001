@@ -111,7 +111,18 @@ export default function HomePage() {
       <main className="container" style={{ flex: 1 }}>
         {/* Hero Banner Carousel */}
         <section className="hero-section">
-          <a href={activeBanner.target_url || '#jackets'} className="hero-banner-wrap" style={{ display: 'block' }}>
+          <a
+            href={activeBanner.target_url || '#jackets'}
+            className="hero-banner-wrap"
+            style={{ display: 'block' }}
+            onClick={(e) => {
+              const target = activeBanner.target_url || '#jackets';
+              if (target.startsWith('#')) {
+                e.preventDefault();
+                document.getElementById(target.slice(1))?.scrollIntoView({ behavior: 'smooth' });
+              }
+            }}
+          >
             <img
               src={activeBanner.image}
               alt={activeBanner.title}
