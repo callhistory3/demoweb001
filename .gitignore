@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+
+# Local SQLite database & user uploads (auto-seeded on first start)
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+uploads/
+
+# Environment & logs
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,903 @@
+{
+  "jackets": [
+    {
+      "title": "Black Faux Leather Hooded Biker Jacket",
+      "price": 599,
+      "mrp": 1899,
+      "image": "/images/catalog/jacket-01.jpg",
+      "color": "Jet Black"
+    },
+    {
+      "title": "Two-Tone Sand & Espresso Hooded Puffer Jacket",
+      "price": 649,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-02.jpg",
+      "color": "Sand & Espresso"
+    },
+    {
+      "title": "Black & Camel Contrast Hooded Varsity Jacket",
+      "price": 579,
+      "mrp": 1799,
+      "image": "/images/catalog/jacket-03.jpg",
+      "color": "Black & Camel"
+    },
+    {
+      "title": "Vintage Espresso Corduroy Hooded Zip Jacket",
+      "price": 629,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-04.jpg",
+      "color": "Espresso Brown"
+    },
+    {
+      "title": "Forest Green & Cream College Varsity Hoodie Jacket",
+      "price": 619,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-05.jpg",
+      "color": "Forest Green & Cream"
+    },
+    {
+      "title": "Multi-Pocket Brown Military Utility Winter Jacket",
+      "price": 699,
+      "mrp": 2299,
+      "image": "/images/catalog/jacket-06.jpg",
+      "color": "Earth Brown"
+    },
+    {
+      "title": "Chestnut Brown Faux Leather Hooded Bomber Jacket",
+      "price": 679,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-07.jpg",
+      "color": "Chestnut Brown"
+    },
+    {
+      "title": "Deep Navy Matte Quilted Stand-Collar Puffer Jacket",
+      "price": 659,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-08.jpg",
+      "color": "Deep Navy"
+    },
+    {
+      "title": "Forest Olive Matte Quilted Stand-Collar Puffer",
+      "price": 649,
+      "mrp": 2149,
+      "image": "/images/catalog/jacket-09.jpg",
+      "color": "Forest Olive"
+    },
+    {
+      "title": "Wine Burgundy Quilted Winter Puffer Jacket",
+      "price": 669,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-10.jpg",
+      "color": "Wine Burgundy"
+    },
+    {
+      "title": "Charcoal Slate Matte Quilted Thermal Puffer",
+      "price": 639,
+      "mrp": 2099,
+      "image": "/images/catalog/jacket-11.jpg",
+      "color": "Charcoal Slate"
+    },
+    {
+      "title": "Burnt Rust Terracotta Insulated Winter Puffer",
+      "price": 679,
+      "mrp": 2249,
+      "image": "/images/catalog/jacket-12.jpg",
+      "color": "Burnt Rust"
+    },
+    {
+      "title": "Ocean Teal High-Collar Down-Fill Puffer Jacket",
+      "price": 659,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-13.jpg",
+      "color": "Ocean Teal"
+    },
+    {
+      "title": "Royal Cobalt Matte Quilted Winter Puffer",
+      "price": 649,
+      "mrp": 2099,
+      "image": "/images/catalog/jacket-14.jpg",
+      "color": "Royal Cobalt"
+    },
+    {
+      "title": "Mustard Ochre Thermal Stand-Collar Puffer",
+      "price": 689,
+      "mrp": 2299,
+      "image": "/images/catalog/jacket-15.jpg",
+      "color": "Mustard Ochre"
+    },
+    {
+      "title": "Crimson Red & Cream College Varsity Hoodie Jacket",
+      "price": 629,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-16.jpg",
+      "color": "Crimson & Cream"
+    },
+    {
+      "title": "Midnight Navy & Cream Varsity Fleece Hoodie",
+      "price": 619,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-17.jpg",
+      "color": "Midnight Navy & Cream"
+    },
+    {
+      "title": "Royal Blue & Ivory Streetwear Varsity Jacket",
+      "price": 639,
+      "mrp": 2049,
+      "image": "/images/catalog/jacket-18.jpg",
+      "color": "Royal Blue & Ivory"
+    },
+    {
+      "title": "Wine Maroon & Cream Retro Campus Varsity Jacket",
+      "price": 629,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-19.jpg",
+      "color": "Wine Maroon & Cream"
+    },
+    {
+      "title": "Deep Purple & Cream Athletic Varsity Hoodie",
+      "price": 609,
+      "mrp": 1949,
+      "image": "/images/catalog/jacket-20.jpg",
+      "color": "Plum Purple & Cream"
+    },
+    {
+      "title": "Burnt Amber & Cream Vintage College Bomber",
+      "price": 619,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-21.jpg",
+      "color": "Burnt Amber & Cream"
+    },
+    {
+      "title": "Charcoal Slate & Cream Minimalist Varsity Jacket",
+      "price": 599,
+      "mrp": 1899,
+      "image": "/images/catalog/jacket-22.jpg",
+      "color": "Charcoal & Cream"
+    },
+    {
+      "title": "Army Olive Corduroy Hooded Zip Winter Jacket",
+      "price": 639,
+      "mrp": 2049,
+      "image": "/images/catalog/jacket-23.jpg",
+      "color": "Army Olive"
+    },
+    {
+      "title": "Midnight Navy Suede-Cord Hooded Bomber Jacket",
+      "price": 649,
+      "mrp": 2099,
+      "image": "/images/catalog/jacket-24.jpg",
+      "color": "Midnight Navy"
+    },
+    {
+      "title": "Burgundy Wine Velvet-Cord Hooded Zip Jacket",
+      "price": 659,
+      "mrp": 2149,
+      "image": "/images/catalog/jacket-25.jpg",
+      "color": "Burgundy Wine"
+    },
+    {
+      "title": "Charcoal Graphite Textured Corduroy Zip Jacket",
+      "price": 619,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-26.jpg",
+      "color": "Charcoal Graphite"
+    },
+    {
+      "title": "Camel Tan Brushed Suede Hooded Bomber",
+      "price": 649,
+      "mrp": 2099,
+      "image": "/images/catalog/jacket-27.jpg",
+      "color": "Camel Tan"
+    },
+    {
+      "title": "Deep Teal Brushed Corduroy Streetwear Jacket",
+      "price": 639,
+      "mrp": 2049,
+      "image": "/images/catalog/jacket-28.jpg",
+      "color": "Deep Teal"
+    },
+    {
+      "title": "Rust Copper Heritage Suede-Cord Zip Jacket",
+      "price": 669,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-29.jpg",
+      "color": "Rust Copper"
+    },
+    {
+      "title": "Sage Olive & Cocoa Two-Tone Winter Puffer",
+      "price": 669,
+      "mrp": 2249,
+      "image": "/images/catalog/jacket-30.jpg",
+      "color": "Sage & Cocoa"
+    },
+    {
+      "title": "Slate Grey & Charcoal Two-Tone Hooded Puffer",
+      "price": 649,
+      "mrp": 2149,
+      "image": "/images/catalog/jacket-31.jpg",
+      "color": "Slate & Charcoal"
+    },
+    {
+      "title": "Ice Blue & Navy Two-Tone Insulated Puffer",
+      "price": 679,
+      "mrp": 2299,
+      "image": "/images/catalog/jacket-32.jpg",
+      "color": "Ice Blue & Navy"
+    },
+    {
+      "title": "Warm Caramel & Espresso Thermal Puffer Coat",
+      "price": 699,
+      "mrp": 2349,
+      "image": "/images/catalog/jacket-33.jpg",
+      "color": "Caramel & Espresso"
+    },
+    {
+      "title": "Rose Taupe & Plum Two-Tone Hooded Winter Coat",
+      "price": 659,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-34.jpg",
+      "color": "Rose Taupe & Plum"
+    },
+    {
+      "title": "Arctic Cream & Steel Two-Tone Heavy Puffer",
+      "price": 689,
+      "mrp": 2299,
+      "image": "/images/catalog/jacket-35.jpg",
+      "color": "Arctic Cream & Steel"
+    },
+    {
+      "title": "Army Olive Shearling-Collar Utility Cargo Jacket",
+      "price": 719,
+      "mrp": 2399,
+      "image": "/images/catalog/jacket-36.jpg",
+      "color": "Army Olive"
+    },
+    {
+      "title": "Jet Charcoal Multi-Pocket Tactical Field Jacket",
+      "price": 699,
+      "mrp": 2299,
+      "image": "/images/catalog/jacket-37.jpg",
+      "color": "Jet Charcoal"
+    },
+    {
+      "title": "Desert Khaki Cotton Twill Expedition Jacket",
+      "price": 709,
+      "mrp": 2349,
+      "image": "/images/catalog/jacket-38.jpg",
+      "color": "Desert Khaki"
+    },
+    {
+      "title": "Midnight Navy Shearling-Collar Utility Jacket",
+      "price": 729,
+      "mrp": 2449,
+      "image": "/images/catalog/jacket-39.jpg",
+      "color": "Midnight Navy"
+    },
+    {
+      "title": "Oxblood Maroon Heavy Canvas Utility Jacket",
+      "price": 719,
+      "mrp": 2399,
+      "image": "/images/catalog/jacket-40.jpg",
+      "color": "Oxblood Maroon"
+    },
+    {
+      "title": "Forest Pine Insulated 4-Pocket Field Jacket",
+      "price": 739,
+      "mrp": 2499,
+      "image": "/images/catalog/jacket-41.jpg",
+      "color": "Forest Pine"
+    },
+    {
+      "title": "Oxblood Wine Faux Leather Hooded Bomber Jacket",
+      "price": 689,
+      "mrp": 2249,
+      "image": "/images/catalog/jacket-42.jpg",
+      "color": "Oxblood Wine"
+    },
+    {
+      "title": "Dark Espresso Matte PU Leather Hooded Jacket",
+      "price": 679,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-43.jpg",
+      "color": "Dark Espresso"
+    },
+    {
+      "title": "Cognac Tan Glossy Moto Leather-Look Bomber",
+      "price": 699,
+      "mrp": 2299,
+      "image": "/images/catalog/jacket-44.jpg",
+      "color": "Cognac Tan"
+    },
+    {
+      "title": "Forest Olive PU Leather Hooded Street Bomber",
+      "price": 669,
+      "mrp": 2199,
+      "image": "/images/catalog/jacket-45.jpg",
+      "color": "Forest Olive"
+    },
+    {
+      "title": "Midnight Slate Faux Leather Layered Hood Jacket",
+      "price": 689,
+      "mrp": 2249,
+      "image": "/images/catalog/jacket-46.jpg",
+      "color": "Midnight Slate"
+    },
+    {
+      "title": "Stealth Graphite Leather-Look Hooded Jacket",
+      "price": 659,
+      "mrp": 2149,
+      "image": "/images/catalog/jacket-47.jpg",
+      "color": "Stealth Graphite"
+    },
+    {
+      "title": "Black & Crimson Contrast Hooded Varsity Jacket",
+      "price": 589,
+      "mrp": 1899,
+      "image": "/images/catalog/jacket-48.jpg",
+      "color": "Black & Crimson"
+    },
+    {
+      "title": "Black & Cobalt Blue Streetwear Varsity Bomber",
+      "price": 599,
+      "mrp": 1899,
+      "image": "/images/catalog/jacket-49.jpg",
+      "color": "Black & Cobalt"
+    },
+    {
+      "title": "Black & Olive Contrast Sleeves Hooded Jacket",
+      "price": 579,
+      "mrp": 1799,
+      "image": "/images/catalog/jacket-50.jpg",
+      "color": "Black & Olive"
+    },
+    {
+      "title": "Midnight Navy Moto Faux Leather Biker Jacket",
+      "price": 619,
+      "mrp": 1999,
+      "image": "/images/catalog/jacket-51.jpg",
+      "color": "Midnight Navy"
+    },
+    {
+      "title": "Deep Olive Matte Riding Faux Leather Jacket",
+      "price": 629,
+      "mrp": 2049,
+      "image": "/images/catalog/jacket-52.jpg",
+      "color": "Deep Olive"
+    }
+  ],
+  "combo-pairs": [
+    {
+      "title": "Navy Embroidered Denim Overshirt & Sand Chino Combo",
+      "price": 749,
+      "mrp": 2499,
+      "image": "/images/catalog/combo-01.jpg",
+      "color": "Navy & Sand"
+    },
+    {
+      "title": "Burgundy Corduroy Overshirt & Charcoal Trouser Combo",
+      "price": 699,
+      "mrp": 2299,
+      "image": "/images/catalog/combo-02.jpg",
+      "color": "Burgundy & Charcoal"
+    },
+    {
+      "title": "Forest Olive Overshirt & Stone Beige Trouser Combo",
+      "price": 729,
+      "mrp": 2399,
+      "image": "/images/catalog/combo-03.jpg",
+      "color": "Olive & Stone"
+    },
+    {
+      "title": "Charcoal Slate Denim Overshirt & Khaki Chino Set",
+      "price": 719,
+      "mrp": 2349,
+      "image": "/images/catalog/combo-04.jpg",
+      "color": "Charcoal & Khaki"
+    },
+    {
+      "title": "Ocean Teal Twill Overshirt & Ivory Trouser Combo",
+      "price": 739,
+      "mrp": 2449,
+      "image": "/images/catalog/combo-05.jpg",
+      "color": "Teal & Ivory"
+    },
+    {
+      "title": "Wine Plum Embroidered Shacket & Grey Trouser Pair",
+      "price": 759,
+      "mrp": 2499,
+      "image": "/images/catalog/combo-06.jpg",
+      "color": "Plum & Grey"
+    },
+    {
+      "title": "Rust Copper Utility Overshirt & Charcoal Pant Combo",
+      "price": 749,
+      "mrp": 2449,
+      "image": "/images/catalog/combo-07.jpg",
+      "color": "Rust & Charcoal"
+    },
+    {
+      "title": "Royal Indigo Overshirt & Espresso Brown Chino Set",
+      "price": 729,
+      "mrp": 2399,
+      "image": "/images/catalog/combo-08.jpg",
+      "color": "Indigo & Espresso"
+    },
+    {
+      "title": "Mustard Ochre Casual Overshirt & Slate Trouser Pair",
+      "price": 699,
+      "mrp": 2299,
+      "image": "/images/catalog/combo-09.jpg",
+      "color": "Mustard & Slate"
+    },
+    {
+      "title": "Deep Emerald Overshirt & Cream Twill Trouser Combo",
+      "price": 739,
+      "mrp": 2399,
+      "image": "/images/catalog/combo-10.jpg",
+      "color": "Emerald & Cream"
+    },
+    {
+      "title": "Steel Blue Resort Overshirt & Olive Cargo Pant Set",
+      "price": 719,
+      "mrp": 2299,
+      "image": "/images/catalog/combo-11.jpg",
+      "color": "Steel Blue & Olive"
+    },
+    {
+      "title": "Crimson Red Textured Overshirt & Graphite Trouser",
+      "price": 749,
+      "mrp": 2499,
+      "image": "/images/catalog/combo-12.jpg",
+      "color": "Crimson & Graphite"
+    },
+    {
+      "title": "Midnight Navy Shacket & Warm Camel Trouser Combo",
+      "price": 729,
+      "mrp": 2399,
+      "image": "/images/catalog/combo-13.jpg",
+      "color": "Navy & Camel"
+    },
+    {
+      "title": "Forest Green Corduroy Shacket & Charcoal Pant Set",
+      "price": 719,
+      "mrp": 2349,
+      "image": "/images/catalog/combo-14.jpg",
+      "color": "Forest & Charcoal"
+    },
+    {
+      "title": "Midnight Navy Corduroy Overshirt & Stone Grey Pant",
+      "price": 709,
+      "mrp": 2299,
+      "image": "/images/catalog/combo-15.jpg",
+      "color": "Navy & Stone Grey"
+    },
+    {
+      "title": "Espresso Brown Corduroy Jacket-Shirt & Sand Chino",
+      "price": 729,
+      "mrp": 2399,
+      "image": "/images/catalog/combo-16.jpg",
+      "color": "Espresso & Sand"
+    },
+    {
+      "title": "Peacock Teal Corduroy Overshirt & Jet Black Pant",
+      "price": 739,
+      "mrp": 2449,
+      "image": "/images/catalog/combo-17.jpg",
+      "color": "Peacock & Black"
+    },
+    {
+      "title": "Burnt Terracotta Corduroy Shacket & Navy Trouser",
+      "price": 719,
+      "mrp": 2349,
+      "image": "/images/catalog/combo-18.jpg",
+      "color": "Terracotta & Navy"
+    },
+    {
+      "title": "Charcoal Ribbed Corduroy Shacket & Beige Trouser",
+      "price": 699,
+      "mrp": 2249,
+      "image": "/images/catalog/combo-19.jpg",
+      "color": "Charcoal & Beige"
+    },
+    {
+      "title": "Royal Purple Corduroy Overshirt & Slate Formal Set",
+      "price": 749,
+      "mrp": 2499,
+      "image": "/images/catalog/combo-20.jpg",
+      "color": "Royal Purple & Slate"
+    },
+    {
+      "title": "Army Olive Corduroy Overshirt & Cocoa Trouser Set",
+      "price": 709,
+      "mrp": 2299,
+      "image": "/images/catalog/combo-21.jpg",
+      "color": "Olive & Cocoa"
+    },
+    {
+      "title": "Cobalt Blue Corduroy Shacket & Graphite Trouser",
+      "price": 729,
+      "mrp": 2399,
+      "image": "/images/catalog/combo-22.jpg",
+      "color": "Cobalt & Graphite"
+    },
+    {
+      "title": "Warm Mustard Corduroy Shacket & Charcoal Pant",
+      "price": 689,
+      "mrp": 2199,
+      "image": "/images/catalog/combo-23.jpg",
+      "color": "Mustard & Charcoal"
+    }
+  ],
+  "grocery": [
+    {
+      "title": "Premium Dry Fruits Combo Pack of 4 (1Kg \u2014 4 \u00d7 250g Jars)",
+      "price": 549,
+      "mrp": 1299,
+      "image": "/images/catalog/grocery-01.jpg",
+      "color": "Classic 4-Jar Pack"
+    },
+    {
+      "title": "Roasted Honey-Glazed Nuts & Golden Raisins Gift Pack (1Kg)",
+      "price": 629,
+      "mrp": 1499,
+      "image": "/images/catalog/grocery-02.jpg",
+      "color": "Honey Roast Edition"
+    },
+    {
+      "title": "Green Pistachio, Almond & Seed Superfood 4-Jar Combo (1Kg)",
+      "price": 589,
+      "mrp": 1399,
+      "image": "/images/catalog/grocery-03.jpg",
+      "color": "Green Superfood Pack"
+    },
+    {
+      "title": "Festive Royal Dry Fruits & Berry Medley Family Box (1.2Kg)",
+      "price": 699,
+      "mrp": 1599,
+      "image": "/images/catalog/grocery-04.jpg",
+      "color": "Berry Medley Pack"
+    }
+  ],
+  "home-and-kitchen": [
+    {
+      "title": "ChefPro 8-Piece Matte Black Non-Stick Induction Cookware Set",
+      "price": 1199,
+      "mrp": 3499,
+      "image": "/images/catalog/home-and-kitchen-01.jpg",
+      "color": "Matte Black"
+    },
+    {
+      "title": "Royal Burgundy Granite 8-Piece Induction Cookware Set",
+      "price": 1299,
+      "mrp": 3699,
+      "image": "/images/catalog/home-and-kitchen-02.jpg",
+      "color": "Royal Burgundy"
+    },
+    {
+      "title": "Copper-Bronze Heavy Gauge Non-Stick Kitchen Cookware Combo",
+      "price": 1349,
+      "mrp": 3899,
+      "image": "/images/catalog/home-and-kitchen-03.jpg",
+      "color": "Copper Bronze"
+    },
+    {
+      "title": "Nordic Slate Blue Ceramic-Coated 8-Piece Cookware Set",
+      "price": 1249,
+      "mrp": 3599,
+      "image": "/images/catalog/home-and-kitchen-04.jpg",
+      "color": "Nordic Slate Blue"
+    },
+    {
+      "title": "Forest Emerald PFOA-Free Granite Induction Cookware Set",
+      "price": 1279,
+      "mrp": 3649,
+      "image": "/images/catalog/home-and-kitchen-05.jpg",
+      "color": "Forest Emerald"
+    }
+  ],
+  "smart-gadget": [
+    {
+      "title": "ApexFit Ultra 49mm AMOLED Smartwatch (Alpine Orange)",
+      "price": 1299,
+      "mrp": 4999,
+      "image": "/images/catalog/smart-gadget-01.jpg",
+      "color": "Alpine Orange"
+    },
+    {
+      "title": "ApexFit Ultra 49mm AMOLED Smartwatch (Midnight Blue)",
+      "price": 1349,
+      "mrp": 4999,
+      "image": "/images/catalog/smart-gadget-02.jpg",
+      "color": "Midnight Blue"
+    },
+    {
+      "title": "ApexFit Ultra 49mm AMOLED Smartwatch (Forest Olive)",
+      "price": 1249,
+      "mrp": 4799,
+      "image": "/images/catalog/smart-gadget-03.jpg",
+      "color": "Forest Olive"
+    },
+    {
+      "title": "SonicWave 260W Bluetooth Home Theater Soundbar (Matte Black)",
+      "price": 2499,
+      "mrp": 7999,
+      "image": "/images/catalog/smart-gadget-04.jpg",
+      "color": "Matte Black"
+    },
+    {
+      "title": "CinemaBass 220W Wireless Subwoofer Soundbar (Gunmetal Blue)",
+      "price": 2299,
+      "mrp": 7499,
+      "image": "/images/catalog/smart-gadget-05.jpg",
+      "color": "Gunmetal Blue"
+    }
+  ],
+  "mobiles": [
+    {
+      "title": "NovaX 5G Smartphone \u2014 Glacier Silver (8GB / 256GB)",
+      "price": 14999,
+      "mrp": 21999,
+      "image": "/images/catalog/mobiles-01.jpg",
+      "color": "Glacier Silver"
+    },
+    {
+      "title": "NovaX Pro 5G Smartphone \u2014 Midnight Violet (12GB / 256GB)",
+      "price": 18999,
+      "mrp": 26999,
+      "image": "/images/catalog/mobiles-02.jpg",
+      "color": "Midnight Violet"
+    },
+    {
+      "title": "NovaX Lite 5G Smartphone \u2014 Emerald Teal (6GB / 128GB)",
+      "price": 11499,
+      "mrp": 16499,
+      "image": "/images/catalog/mobiles-03.jpg",
+      "color": "Emerald Teal"
+    },
+    {
+      "title": "NovaX Ultra 5G Smartphone \u2014 Sunset Gold (12GB / 512GB)",
+      "price": 24999,
+      "mrp": 34999,
+      "image": "/images/catalog/mobiles-04.jpg",
+      "color": "Sunset Gold"
+    }
+  ],
+  "tv-appliances": [
+    {
+      "title": "AeroSave 1200mm BLDC Remote Ceiling Fan (Matte White & Gold)",
+      "price": 2199,
+      "mrp": 4499,
+      "image": "/images/catalog/tv-appliances-01.jpg",
+      "color": "Matte White & Gold"
+    },
+    {
+      "title": "BreezeMax 1200mm BLDC Ceiling Fan (Warm Champagne)",
+      "price": 2349,
+      "mrp": 4799,
+      "image": "/images/catalog/tv-appliances-02.jpg",
+      "color": "Warm Champagne"
+    },
+    {
+      "title": "VoltSmart 1200mm Energy-Saver BLDC Fan (Cool Silver Blue)",
+      "price": 2249,
+      "mrp": 4599,
+      "image": "/images/catalog/tv-appliances-03.jpg",
+      "color": "Cool Silver Blue"
+    },
+    {
+      "title": "EcoSpin 1200mm Silent BLDC Remote Fan (Espresso Bronze)",
+      "price": 2399,
+      "mrp": 4899,
+      "image": "/images/catalog/tv-appliances-04.jpg",
+      "color": "Espresso Bronze"
+    }
+  ],
+  "beauty-toys-sports": [
+    {
+      "title": "VelvetSilk Keratin Shampoo + Conditioner + Serum (Rose Plum)",
+      "price": 499,
+      "mrp": 1299,
+      "image": "/images/catalog/beauty-toys-sports-01.jpg",
+      "color": "Rose Plum"
+    },
+    {
+      "title": "BotaniGlow Argan & Green Tea Hair Care Trio (Botanical Green)",
+      "price": 469,
+      "mrp": 1199,
+      "image": "/images/catalog/beauty-toys-sports-02.jpg",
+      "color": "Botanical Green"
+    },
+    {
+      "title": "GlowFix Vitamin C & Honey Shine Hair Care Combo (Citrus Gold)",
+      "price": 489,
+      "mrp": 1249,
+      "image": "/images/catalog/beauty-toys-sports-03.jpg",
+      "color": "Citrus Gold"
+    },
+    {
+      "title": "AquaSilk Hyaluronic Moisture Hair Repair Kit (Ocean Blue)",
+      "price": 459,
+      "mrp": 1149,
+      "image": "/images/catalog/beauty-toys-sports-04.jpg",
+      "color": "Ocean Blue"
+    }
+  ],
+  "electronics-accessories": [
+    {
+      "title": "AeroBook 15 Slim Laptop \u2014 Natural Silver (i3, 8GB, 512GB SSD)",
+      "price": 29990,
+      "mrp": 46990,
+      "image": "/images/catalog/electronics-accessories-01.jpg",
+      "color": "Natural Silver"
+    },
+    {
+      "title": "AeroBook Pro 15 \u2014 Ocean Teal Wallpaper (i5, 16GB, 512GB SSD)",
+      "price": 42990,
+      "mrp": 64990,
+      "image": "/images/catalog/electronics-accessories-02.jpg",
+      "color": "Space Silver"
+    },
+    {
+      "title": "StudyLite 14 Student Laptop \u2014 Sunset Edition (8GB, 512GB SSD)",
+      "price": 25990,
+      "mrp": 39990,
+      "image": "/images/catalog/electronics-accessories-03.jpg",
+      "color": "Warm Silver"
+    },
+    {
+      "title": "CreatorBook 15 FHD IPS Ultrabook \u2014 Emerald Display (16GB, 1TB)",
+      "price": 47990,
+      "mrp": 69990,
+      "image": "/images/catalog/electronics-accessories-04.jpg",
+      "color": "Titanium Grey"
+    }
+  ],
+  "bags-luggage": [
+    {
+      "title": "UrbanShield 15.6\" Waterproof Laptop Backpack \u2014 Charcoal Grey",
+      "price": 599,
+      "mrp": 1999,
+      "image": "/images/catalog/bags-luggage-01.jpg",
+      "color": "Charcoal Grey"
+    },
+    {
+      "title": "CommuterPro 30L Urban Laptop Backpack \u2014 Midnight Navy",
+      "price": 549,
+      "mrp": 1799,
+      "image": "/images/catalog/bags-luggage-02.jpg",
+      "color": "Midnight Navy"
+    },
+    {
+      "title": "NomadMax 36L Travel Laptop Daypack \u2014 Forest Olive",
+      "price": 679,
+      "mrp": 2199,
+      "image": "/images/catalog/bags-luggage-03.jpg",
+      "color": "Forest Olive"
+    },
+    {
+      "title": "TechVault Anti-Theft College Backpack \u2014 Wine Burgundy",
+      "price": 619,
+      "mrp": 1999,
+      "image": "/images/catalog/bags-luggage-04.jpg",
+      "color": "Wine Burgundy"
+    },
+    {
+      "title": "VoyagerX Heavy-Duty Weekend Backpack \u2014 Espresso Tan",
+      "price": 749,
+      "mrp": 2399,
+      "image": "/images/catalog/bags-luggage-05.jpg",
+      "color": "Espresso Tan"
+    }
+  ],
+  "women-fashion": [
+    {
+      "title": "Festive Printed Cotton Kurta & Dupatta Pack of 3 (Magenta/Teal/Mustard)",
+      "price": 799,
+      "mrp": 2499,
+      "image": "/images/catalog/women-fashion-01.jpg",
+      "color": "Magenta / Teal / Mustard"
+    },
+    {
+      "title": "Jaipuri Block-Print Cotton Kurta Pack of 3 (Royal/Emerald/Coral)",
+      "price": 749,
+      "mrp": 2299,
+      "image": "/images/catalog/women-fashion-02.jpg",
+      "color": "Royal / Emerald / Coral"
+    },
+    {
+      "title": "Sanganeri Floral Ethnic Kurta Combo Pack of 3 (Plum/Indigo/Amber)",
+      "price": 769,
+      "mrp": 2399,
+      "image": "/images/catalog/women-fashion-03.jpg",
+      "color": "Plum / Indigo / Amber"
+    },
+    {
+      "title": "Summer Breeze Printed Office Kurti Pack of 3 (Wine/Sage/Saffron)",
+      "price": 699,
+      "mrp": 2149,
+      "image": "/images/catalog/women-fashion-04.jpg",
+      "color": "Wine / Sage / Saffron"
+    },
+    {
+      "title": "Royal Ethnic Festive Kurta & Dupatta Set of 3 (Peacock/Rose/Gold)",
+      "price": 829,
+      "mrp": 2599,
+      "image": "/images/catalog/women-fashion-05.jpg",
+      "color": "Peacock / Rose / Gold"
+    }
+  ],
+  "men-fashion": [
+    {
+      "title": "Men's Burgundy Textured Corduroy Smart Overshirt",
+      "price": 479,
+      "mrp": 1499,
+      "image": "/images/catalog/men-fashion-01.jpg",
+      "color": "Burgundy"
+    },
+    {
+      "title": "Men's Indigo Embroidered Casual Denim Shirt",
+      "price": 499,
+      "mrp": 1599,
+      "image": "/images/catalog/men-fashion-02.jpg",
+      "color": "Indigo Denim"
+    },
+    {
+      "title": "Men's Forest Olive Ribbed Corduroy Shacket",
+      "price": 489,
+      "mrp": 1549,
+      "image": "/images/catalog/men-fashion-03.jpg",
+      "color": "Forest Olive"
+    },
+    {
+      "title": "Men's Slate Charcoal Relaxed Cotton Utility Shirt",
+      "price": 459,
+      "mrp": 1449,
+      "image": "/images/catalog/men-fashion-04.jpg",
+      "color": "Slate Charcoal"
+    },
+    {
+      "title": "Men's Rust Copper Everyday Brushed Cotton Shirt",
+      "price": 469,
+      "mrp": 1499,
+      "image": "/images/catalog/men-fashion-05.jpg",
+      "color": "Rust Copper"
+    }
+  ],
+  "footwear": [
+    {
+      "title": "StreetStride Chunky Retro Sneakers (Cream & Navy)",
+      "price": 799,
+      "mrp": 2499,
+      "image": "/images/catalog/footwear-01.jpg",
+      "color": "Cream & Navy"
+    },
+    {
+      "title": "AeroWalk Retro Streetwear Sneakers (Forest Green & Cream)",
+      "price": 749,
+      "mrp": 2299,
+      "image": "/images/catalog/footwear-02.jpg",
+      "color": "Forest Green & Cream"
+    },
+    {
+      "title": "CourtClassic Chunky Trainers (Crimson & Off-White)",
+      "price": 779,
+      "mrp": 2399,
+      "image": "/images/catalog/footwear-03.jpg",
+      "color": "Crimson & Off-White"
+    },
+    {
+      "title": "VelocityMesh Cushioned Sneakers (Slate & Royal Blue)",
+      "price": 729,
+      "mrp": 2199,
+      "image": "/images/catalog/footwear-04.jpg",
+      "color": "Slate & Royal Blue"
+    },
+    {
+      "title": "UrbanFlex Everyday Retro Sneakers (Mustard & Charcoal)",
+      "price": 699,
+      "mrp": 2099,
+      "image": "/images/catalog/footwear-05.jpg",
+      "color": "Mustard & Charcoal"
+    }
+  ]
+}

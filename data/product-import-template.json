@@ -1,0 +1,65 @@
+{
+  "dry_run": false,
+  "products": [
+    {
+      "title": "Classic Fleece-Lined Winter Bomber Jacket",
+      "slug": "classic-fleece-lined-winter-bomber-jacket",
+      "product_url": "/product/classic-fleece-lined-winter-bomber-jacket",
+      "category_slug": "jackets",
+      "home_section": "jackets",
+      "price": 649,
+      "mrp": 1999,
+      "rating": 4.4,
+      "review_count": 215,
+      "stock": 50,
+      "image": "/images/jacket-biker-black.jpg",
+      "images": [
+        "/images/jacket-biker-black.jpg",
+        "/images/jacket-cord-brown.jpg"
+      ],
+      "description": "Warm everyday winter bomber jacket with wind-resistant outer shell and soft fleece lining.",
+      "highlights": [
+        "Wind-resistant outer fabric",
+        "Soft brushed fleece lining",
+        "Heavy-duty zipper and dual side pockets"
+      ],
+      "sizes": ["S", "M", "L", "XL", "2XL"],
+      "colors": ["Jet Black", "Espresso Brown"],
+      "trouser_sizes": [],
+      "seller_name": "ShopBazaar Official",
+      "is_trusted": true,
+      "is_featured": true,
+      "is_active": true
+    },
+    {
+      "title": "Smart Casual Textured Overshirt & Chino Combo",
+      "slug": "smart-casual-textured-overshirt-chino-combo",
+      "product_url": "/product/smart-casual-textured-overshirt-chino-combo",
+      "category_slug": "combo-pairs",
+      "home_section": "combo-pairs",
+      "price": 729,
+      "mrp": 2399,
+      "rating": 4.5,
+      "review_count": 164,
+      "stock": 40,
+      "image": "/images/combo-denim-overshirt.jpg",
+      "images": [
+        "/images/combo-denim-overshirt.jpg",
+        "/images/combo-cord-burgundy.jpg"
+      ],
+      "description": "Coordinated 2-piece overshirt and cotton twill trouser combo tailored for smart-casual comfort.",
+      "highlights": [
+        "Includes 1 Overshirt + 1 Matching Trouser",
+        "100% breathable cotton-twill blend",
+        "Separate shirt and trouser size selection"
+      ],
+      "sizes": ["S", "M", "L", "XL", "2XL"],
+      "colors": ["Navy & Beige", "Burgundy & Charcoal"],
+      "trouser_sizes": ["28", "30", "32", "34", "36", "38"],
+      "seller_name": "ShopBazaar Official",
+      "is_trusted": true,
+      "is_featured": false,
+      "is_active": true
+    }
+  ]
+}

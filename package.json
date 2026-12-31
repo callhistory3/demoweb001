@@ -1,0 +1,28 @@
+{
+  "name": "shopbazaar-ecommerce-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first value e-commerce storefront with SQLite backend and full Admin Panel",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite client --port 5173",
+    "build": "vite build client",
+    "start": "node server/index.js",
+    "seed": "node server/seed.js --force"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "concurrently": "^9.1.2",
+    "vite": "^6.3.5"
+  }
+}
