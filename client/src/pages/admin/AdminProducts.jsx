@@ -14,6 +14,7 @@ const EMPTY_FORM = {
   rating: 4.3,
   review_count: 120,
   image: '/images/jacket-biker-black.jpg',
+  images: ['/images/jacket-biker-black.jpg'],
   description: '',
   highlightsText: '',
   sizesText: 'S, M, L, XL, 2XL',
@@ -64,6 +65,7 @@ export default function AdminProducts() {
   const [bulkBusy, setBulkBusy] = useState(false);
   const [editingId, setEditingId] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
+  const [imageUrlInput, setImageUrlInput] = useState('');
   const [uploading, setUploading] = useState(false);
   const [saving, setSaving] = useState(false);
 
@@ -89,12 +91,15 @@ export default function AdminProducts() {
 
   const openCreate = () => {
     setEditingId(null);
-    setForm({ ...EMPTY_FORM, category_slug: categories[0]?.slug || 'jackets' });
+    setForm({ ...EMPTY_FORM, category_slug: categories[0]?.slug || 'jackets', images: [EMPTY_FORM.image] });
+    setImageUrlInput('');
     setModalOpen(true);
   };
 
   const openEdit = (p) => {
     setEditingId(p.id);
+    const gallery = Array.isArray(p.images) && p.images.length > 0 ? p.images : p.image ? [p.image] : [];
+    const normalizedGallery = p.image && !gallery.includes(p.image) ? [p.image, ...gallery] : gallery;
     setForm({
       title: p.title,
       category_slug: p.category_slug,
@@ -104,7 +109,8 @@ export default function AdminProducts() {
       stock: p.stock,
       rating: p.rating,
       review_count: p.review_count,
-      image: p.image,
+      image: p.image || normalizedGallery[0] || '',
+      images: normalizedGallery,
       description: p.description || '',
       highlightsText: (p.highlights || []).join('\n'),
       sizesText: (p.sizes || []).join(', '),
@@ -114,26 +120,69 @@ export default function AdminProducts() {
       is_featured: Boolean(p.is_featured),
       is_active: Boolean(p.is_active),
     });
+    setImageUrlInput('');
     setModalOpen(true);
   };
 
   const handleUpload = async (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
+    const files = Array.from(e.target.files || []);
+    if (files.length === 0) return;
     setUploading(true);
     try {
-      const url = await uploadAdminImage(file);
-      setForm((prev) => ({ ...prev, image: url }));
-      showToast('Image uploaded!');
+      const uploadedUrls = [];
+      for (const file of files) {
+        const url = await uploadAdminImage(file);
+        uploadedUrls.push(url);
+      }
+      setForm((prev) => {
+        const nextImages = [...(prev.images || []), ...uploadedUrls];
+        return {
+          ...prev,
+          image: prev.image || uploadedUrls[0],
+          images: nextImages,
+        };
+      });
+      showToast(`${uploadedUrls.length} photo${uploadedUrls.length > 1 ? 's' : ''} uploaded!`);
     } catch (err) {
       showToast(err.message, 'error');
     } finally {
       setUploading(false);
+      e.target.value = '';
     }
+  };
+
+  const handleAddImageUrl = () => {
+    const clean = imageUrlInput.trim();
+    if (!clean) return;
+    setForm((prev) => {
+      const existing = prev.images || [];
+      const nextImages = existing.includes(clean) ? existing : [...existing, clean];
+      return { ...prev, image: prev.image || clean, images: nextImages };
+    });
+    setImageUrlInput('');
+  };
+
+  const handleSetMainImage = (url) => {
+    setForm((prev) => {
+      const others = (prev.images || []).filter((img) => img !== url);
+      return { ...prev, image: url, images: [url, ...others] };
+    });
+  };
+
+  const handleRemoveImage = (url) => {
+    setForm((prev) => {
+      const remaining = (prev.images || []).filter((img) => img !== url);
+      const nextMain = prev.image === url ? remaining[0] || '' : prev.image;
+      return { ...prev, image: nextMain, images: remaining };
+    });
   };
 
   const handleSave = async (e) => {
     e.preventDefault();
+    const gallery = (form.images || []).filter(Boolean);
+    const mainImg = form.image || gallery[0] || '/images/jacket-biker-black.jpg';
+    const finalGallery = gallery.includes(mainImg) ? gallery : [mainImg, ...gallery];
+
     setSaving(true);
     const payload = {
       title: form.title,
@@ -144,8 +193,8 @@ export default function AdminProducts() {
       stock: Number(form.stock),
       rating: Number(form.rating),
       review_count: Number(form.review_count),
-      image: form.image,
-      images: [form.image],
+      image: mainImg,
+      images: finalGallery,
       description: form.description,
       highlights: form.highlightsText.split('\n').map((s) => s.trim()).filter(Boolean),
       sizes: form.sizesText.split(',').map((s) => s.trim()).filter(Boolean),
@@ -508,6 +557,7 @@ export default function AdminProducts() {
                     <option value="dry-fruits">Dry Fruits &amp; Grocery</option>
                     <option value="home-kitchen">Home &amp; Kitchen</option>
                     <option value="smart-gadgets">Smart Gadgets</option>
+                    <option value="women-fashion">Women Fashion</option>
                   </select>
                 </div>
               </div>
@@ -549,25 +599,118 @@ export default function AdminProducts() {
               </div>
 
               <div className="field-group">
-                <label className="field-label">Product Image URL or Upload</label>
+                <label className="field-label">
+                  Product Photos ({(form.images || []).length} uploaded — select multiple files at once)
+                </label>
                 <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
                   <input
                     className="field-input"
-                    value={form.image}
-                    onChange={(e) => setForm({ ...form, image: e.target.value })}
-                    placeholder="/images/jacket-biker-black.jpg"
+                    value={imageUrlInput}
+                    onChange={(e) => setImageUrlInput(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') {
+                        e.preventDefault();
+                        handleAddImageUrl();
+                      }
+                    }}
+                    placeholder="Paste image URL & click Add URL, or click Upload Photos..."
                   />
-                  <label className="admin-btn" style={{ whiteSpace: 'nowrap', height: 46 }}>
-                    <Upload size={15} /> {uploading ? 'Uploading...' : 'Upload'}
-                    <input type="file" accept="image/*" hidden onChange={handleUpload} />
+                  <button
+                    type="button"
+                    className="admin-btn"
+                    style={{ whiteSpace: 'nowrap', height: 46 }}
+                    onClick={handleAddImageUrl}
+                  >
+                    Add URL
+                  </button>
+                  <label className="admin-btn admin-btn-primary" style={{ whiteSpace: 'nowrap', height: 46 }}>
+                    <Upload size={15} /> {uploading ? 'Uploading...' : 'Upload Photos'}
+                    <input type="file" accept="image/*" multiple hidden onChange={handleUpload} />
                   </label>
                 </div>
-                {form.image && (
-                  <img
-                    src={form.image}
-                    alt="Preview"
-                    style={{ width: 64, height: 64, objectFit: 'contain', marginTop: 8, borderRadius: 8, border: '1px solid #ececf2' }}
-                  />
+
+                {(form.images || []).length > 0 && (
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 10 }}>
+                    {(form.images || []).map((imgUrl, idx) => {
+                      const isMain = imgUrl === form.image;
+                      return (
+                        <div
+                          key={`${imgUrl}-${idx}`}
+                          style={{
+                            position: 'relative',
+                            width: 82,
+                            borderRadius: 10,
+                            border: isMain ? '2px solid #9f2089' : '1px solid #e2e4ec',
+                            background: '#ffffff',
+                            padding: 4,
+                            textAlign: 'center',
+                          }}
+                        >
+                          <img
+                            src={imgUrl}
+                            alt={`Product ${idx + 1}`}
+                            style={{ width: '100%', height: 64, objectFit: 'contain', borderRadius: 6 }}
+                          />
+                          <button
+                            type="button"
+                            onClick={() => handleRemoveImage(imgUrl)}
+                            aria-label="Remove photo"
+                            style={{
+                              position: 'absolute',
+                              top: -7,
+                              right: -7,
+                              width: 20,
+                              height: 20,
+                              borderRadius: '50%',
+                              border: 'none',
+                              background: '#ef4444',
+                              color: '#ffffff',
+                              fontSize: 12,
+                              fontWeight: 700,
+                              cursor: 'pointer',
+                              lineHeight: '20px',
+                            }}
+                          >
+                            ×
+                          </button>
+                          {isMain ? (
+                            <div
+                              style={{
+                                marginTop: 4,
+                                fontSize: 10,
+                                fontWeight: 800,
+                                color: '#ffffff',
+                                background: '#9f2089',
+                                borderRadius: 4,
+                                padding: '2px 4px',
+                              }}
+                            >
+                              MAIN
+                            </div>
+                          ) : (
+                            <button
+                              type="button"
+                              onClick={() => handleSetMainImage(imgUrl)}
+                              style={{
+                                marginTop: 4,
+                                width: '100%',
+                                border: '1px solid #e5e7eb',
+                                background: '#f9fafb',
+                                color: '#374151',
+                                fontSize: 10,
+                                fontWeight: 700,
+                                borderRadius: 4,
+                                padding: '2px 4px',
+                                cursor: 'pointer',
+                              }}
+                            >
+                              Set Main
+                            </button>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
                 )}
               </div>
 

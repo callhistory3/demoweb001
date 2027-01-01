@@ -291,6 +291,18 @@ export function installStaticApiFallback() {
       return jsonResp({ admin: { id: 1, email: 'admin@shopbazaar.com', name: 'Store Administrator' } });
     }
 
+    if (pathname === '/api/admin/upload' && method === 'POST') {
+      const file = init.body instanceof FormData ? init.body.get('image') : null;
+      if (!file) return jsonResp({ error: 'No image selected' }, 400);
+      const dataUrl = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result || ''));
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+      return jsonResp({ url: dataUrl });
+    }
+
     if (pathname === '/api/admin/dashboard') {
       const revenue = db.orders.reduce((s, o) => s + Number(o.total || 0), 0);
       const categoryBreakdown = db.categories.map((c) => ({
