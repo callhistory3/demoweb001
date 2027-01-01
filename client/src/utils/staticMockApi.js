@@ -1,7 +1,7 @@
 // Static GitHub Pages fallback layer (only activated when VITE_STATIC_MODE=true).
 // Full-stack Node/Express + SQLite mode never loads or runs this interceptor.
 
-const LS_KEY = 'sb_static_db_v2';
+const LS_KEY = 'sb_static_db_v3';
 const BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
 
 function prefixAsset(url) {
