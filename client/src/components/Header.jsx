@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Menu, Heart, ShoppingCart, Search, ShieldCheck } from 'lucide-react';
+import { Menu, Heart, ShoppingCart, Search } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 
 export default function Header({ initialQuery = '' }) {
@@ -28,15 +28,11 @@ export default function Header({ initialQuery = '' }) {
               <Menu size={22} />
             </button>
             <Link to="/home" className="brand-wordmark">
-              {settings.store_name || 'shopbazaar'}
+              {settings.store_name || settings.store_display_name || 'shopbazaar'}
             </Link>
           </div>
 
           <div className="header-actions">
-            <Link to="/admin" className="header-admin-pill" title="Open Admin Panel">
-              <ShieldCheck size={14} />
-              <span>Admin</span>
-            </Link>
             <Link to="/wishlist" className="icon-btn" aria-label="Wishlist">
               <Heart size={22} color="#ED3843" fill={wishlist.length > 0 ? '#ED3843' : 'none'} />
               {wishlist.length > 0 && <span className="cart-badge wishlist-badge">{wishlist.length}</span>}

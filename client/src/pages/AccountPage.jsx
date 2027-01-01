@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { User, MapPin, Bell, ShieldCheck } from 'lucide-react';
+import { User, MapPin, Bell } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { INDIAN_STATES } from './AddressPage';
 import Header from '../components/Header';
@@ -19,9 +18,6 @@ export default function AccountPage() {
       <main className="container" style={{ flex: 1, maxWidth: 820, padding: '20px 14px 36px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 16 }}>
           <h1 style={{ fontSize: 24, fontWeight: 800 }}>My Account</h1>
-          <Link to="/admin" className="header-admin-pill" style={{ padding: '8px 14px', fontSize: 13 }}>
-            <ShieldCheck size={15} /> Open Store Admin Panel
-          </Link>
         </div>
 
         {/* Profile */}

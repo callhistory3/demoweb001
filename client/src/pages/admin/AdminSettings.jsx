@@ -193,12 +193,25 @@ export default function AdminSettings() {
 
           <div className="field-row-2">
             <div className="field-group">
-              <label className="field-label">Header Wordmark (lowercase style)</label>
-              <input className="field-input" value={form.store_name || ''} onChange={(e) => setForm({ ...form, store_name: e.target.value })} />
+              <label className="field-label">Main Website Name (Header, Banner, Footer &amp; Tab Title)</label>
+              <input
+                className="field-input"
+                value={form.store_display_name || form.store_name || ''}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  setForm({ ...form, store_display_name: val, store_name: val.toLowerCase() });
+                }}
+                placeholder="e.g. ShopBazaar"
+              />
             </div>
             <div className="field-group">
-              <label className="field-label">Display Brand Name</label>
-              <input className="field-input" value={form.store_display_name || ''} onChange={(e) => setForm({ ...form, store_display_name: e.target.value })} />
+              <label className="field-label">Header Logo Wordmark (custom override)</label>
+              <input
+                className="field-input"
+                value={form.store_name || ''}
+                onChange={(e) => setForm({ ...form, store_name: e.target.value })}
+                placeholder="e.g. shopbazaar"
+              />
             </div>
           </div>
 

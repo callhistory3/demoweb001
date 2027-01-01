@@ -54,7 +54,6 @@ export default function Footer() {
               <li><Link to="/help">Return Policy &amp; FAQs</Link></li>
               <li><Link to="/help#contact">Contact Support</Link></li>
               <li><Link to="/account">My Account</Link></li>
-              <li><Link to="/admin">Admin Panel</Link></li>
             </ul>
           </div>
         </div>

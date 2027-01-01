@@ -95,12 +95,24 @@ export function StoreProvider({ children }) {
       if (!res.ok) return;
       const data = await res.json();
       if (data.settings) {
-        setSettings((prev) => ({ ...prev, ...data.settings }));
-        if (data.settings.primary_color) {
-          document.documentElement.style.setProperty('--brand', data.settings.primary_color);
+        const merged = { ...data.settings };
+        if (
+          merged.store_display_name &&
+          merged.store_display_name.toLowerCase() !== 'shopbazaar' &&
+          (!merged.store_name || merged.store_name.toLowerCase() === 'shopbazaar')
+        ) {
+          merged.store_name = merged.store_display_name.toLowerCase();
         }
-        if (data.settings.accent_dark) {
-          document.documentElement.style.setProperty('--brand-dark', data.settings.accent_dark);
+        setSettings((prev) => ({ ...prev, ...merged }));
+        if (merged.primary_color) {
+          document.documentElement.style.setProperty('--brand', merged.primary_color);
+        }
+        if (merged.accent_dark) {
+          document.documentElement.style.setProperty('--brand-dark', merged.accent_dark);
+        }
+        const siteName = merged.store_display_name || merged.store_name;
+        if (siteName) {
+          document.title = `Daily Deals & Shopping — ${siteName}`;
         }
       }
       if (Array.isArray(data.categories)) setCategories(data.categories);
