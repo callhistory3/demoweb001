@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   ChevronLeft,
@@ -76,6 +76,8 @@ export default function ProductDetailPage() {
   const [selectedColor, setSelectedColor] = useState('');
   const [selectedTrouser, setSelectedTrouser] = useState('');
   const [zoomImage, setZoomImage] = useState(null);
+  const [hoverZoom, setHoverZoom] = useState({ active: false, x: 50, y: 50, lensX: 0, lensY: 0 });
+  const stageRef = useRef(null);
 
   const [reviewForm, setReviewForm] = useState({ author_name: '', rating: 5, title: '', body: '' });
   const [submittingReview, setSubmittingReview] = useState(false);
@@ -101,7 +103,18 @@ export default function ProductDetailPage() {
       .finally(() => {
         if (active) setLoading(false);
       });
-    return () => {
+    const handleStageMove = (e) => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const rect = stage.getBoundingClientRect();
+    const relX = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
+    const relY = Math.max(0, Math.min(rect.height, e.clientY - rect.top));
+    const pctX = (relX / rect.width) * 100;
+    const pctY = (relY / rect.height) * 100;
+    setHoverZoom({ active: true, x: pctX, y: pctY, lensX: relX, lensY: relY });
+  };
+
+  return () => {
       active = false;
     };
   }, [slug]);
@@ -111,7 +124,18 @@ export default function ProductDetailPage() {
   }
 
   if (!data || !data.product) {
-    return (
+    const handleStageMove = (e) => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const rect = stage.getBoundingClientRect();
+    const relX = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
+    const relY = Math.max(0, Math.min(rect.height, e.clientY - rect.top));
+    const pctX = (relX / rect.width) * 100;
+    const pctY = (relY / rect.height) * 100;
+    setHoverZoom({ active: true, x: pctX, y: pctY, lensX: relX, lensY: relY });
+  };
+
+  return (
       <div className="container" style={{ padding: '60px 16px', textAlign: 'center' }}>
         <h2>Product Not Found</h2>
         <Link to="/home" className="btn-solid-brand" style={{ marginTop: 16, padding: '0 24px' }}>
@@ -180,6 +204,17 @@ export default function ProductDetailPage() {
     }
   };
 
+  const handleStageMove = (e) => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const rect = stage.getBoundingClientRect();
+    const relX = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
+    const relY = Math.max(0, Math.min(rect.height, e.clientY - rect.top));
+    const pctX = (relX / rect.width) * 100;
+    const pctY = (relY / rect.height) * 100;
+    setHoverZoom({ active: true, x: pctX, y: pctY, lensX: relX, lensY: relY });
+  };
+
   return (
     <div>
       <header className="sub-header">
@@ -205,8 +240,8 @@ export default function ProductDetailPage() {
       </header>
 
       <main className="pdp-shell">
-        <div className="pdp-grid">
-          {/* Left Gallery */}
+        <div className="pdp-grid" style={{ position: 'relative' }}>
+          {/* Left Gallery with Hover Magnifier */}
           <div className="pdp-gallery-card">
             <button
               type="button"
@@ -225,12 +260,36 @@ export default function ProductDetailPage() {
             >
               <ZoomIn size={18} />
             </button>
-            <img
-              src={activeImage || product.image}
-              alt={product.title}
-              className="pdp-main-img"
+
+            <div
+              ref={stageRef}
+              className={`pdp-zoom-stage ${hoverZoom.active ? 'zooming' : ''}`}
+              onMouseEnter={handleStageMove}
+              onMouseMove={handleStageMove}
+              onMouseLeave={() => setHoverZoom((prev) => ({ ...prev, active: false }))}
               onClick={() => setZoomImage(activeImage || product.image)}
-            />
+            >
+              <img
+                src={activeImage || product.image}
+                alt={product.title}
+                className="pdp-main-img"
+                style={
+                  hoverZoom.active
+                    ? { '--zoom-x': `${hoverZoom.x}%`, '--zoom-y': `${hoverZoom.y}%` }
+                    : undefined
+                }
+              />
+              {hoverZoom.active && (
+                <div
+                  className="pdp-zoom-lens"
+                  style={{ left: hoverZoom.lensX, top: hoverZoom.lensY }}
+                />
+              )}
+              {!hoverZoom.active && (
+                <span className="pdp-zoom-hint">Hover to zoom</span>
+              )}
+            </div>
+
             <div style={{ fontSize: 12.5, fontWeight: 700, color: '#535766', marginTop: 10 }}>
               {gallery.length} Product Image{gallery.length > 1 ? 's' : ''} &amp; Styles
             </div>
@@ -242,13 +301,24 @@ export default function ProductDetailPage() {
                   alt={`${product.title} ${i + 1}`}
                   className={`pdp-thumb ${activeImage === img ? 'active' : ''}`}
                   onClick={() => setActiveImage(img)}
+                  onMouseEnter={() => setActiveImage(img)}
                 />
               ))}
             </div>
           </div>
 
-          {/* Right Product Info */}
-          <div>
+          {/* Right Product Info + Floating Desktop Zoom Preview Pane */}
+          <div style={{ position: 'relative' }}>
+            {hoverZoom.active && (
+              <div
+                className="pdp-zoom-preview"
+                aria-hidden="true"
+                style={{
+                  backgroundImage: `url("${activeImage || product.image}")`,
+                  backgroundPosition: `${hoverZoom.x}% ${hoverZoom.y}%`,
+                }}
+              />
+            )}
             <div className="pdp-card">
               <h1 className="pdp-title">{product.title}</h1>
               <div className="pdp-price-bar">
